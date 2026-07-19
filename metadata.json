@@ -1,0 +1,9 @@
+{
+  "name": "Remix: Docbit",
+  "description": "Imported from GitHub: docbitindia/Docbit",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "PDF manipulation",
+    "Client-side processing"
+  ]
+}
